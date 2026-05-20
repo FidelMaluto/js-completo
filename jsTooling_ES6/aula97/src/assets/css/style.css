@@ -1,0 +1,20 @@
+*{
+    margin: 1;
+    padding: 1;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: aqua;
+}
+
+section {
+    width: 400px;
+    padding: 10px;
+    background-color: #fff;
+    border-radius: 10px;
+    font-size: 18px bold;
+    text-align: center;
+    font-weight: 18px bold;
+    margin: 30px auto;
+}

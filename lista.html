@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de tarefa</title>
+</head>
+
+<body>
+    <input type="text" id="inputList" placeholder="Digite sua tarefa">
+    <button onclick="list()">Listar</button>
+    <ul id="addList"></ul>
+ 
+    <script>  
+        let inputList = document.getElementById('inputList');
+        let addList = document.getElementById('addList');
+        
+        function list(){
+            let task = inputList.value.trim();
+            task = task.replace(/</g, '&lt');
+
+            if(task !==""){
+                let li = document.createElement('li');
+                li.innerHTML = `
+                    <span>${task}</span> 
+                    <button onclick="editar(this)">Editar</button>
+                    <button onclick="excluir(this)">Excluir</button>
+                `;
+
+                addList.appendChild(li);
+                inputList.value = "";
+            };
+        };
+
+        function editar(buttom){
+            let li = buttom.parentElement;
+            let span = li.querySelector('span');
+            let newTask = prompt('Editar tarefa: ', span.textContent);
+
+            if(newTask !== null && newTask.trim() !== ""){
+                span.textContent = newTask.trim();
+            }
+        }
+
+        function excluir(buttom){
+            let li = buttom.parentElement;
+            addList.removeChild(li);
+        }
+        
+    </script>
+</body>
+
+</html>

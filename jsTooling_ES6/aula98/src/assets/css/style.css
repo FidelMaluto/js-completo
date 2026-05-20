@@ -1,0 +1,30 @@
+*{
+    margin: 1;
+    padding: 1;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #259b4c;
+}
+
+section {
+    width: 400px;
+    padding: 10px;
+    background-color: #fff;
+    border-radius: 10px;
+    font-size: 18px bold;
+    text-align: center;
+    margin: 30px auto;
+}
+
+.senhaGerada {
+    font-size: 2rem;
+    color: #259b4c;
+    margin: 40px 0;
+}
+
+input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+}

@@ -1,0 +1,72 @@
+[
+    {
+        "nome": "Fidel",
+        "email": "fidel@gmail.co.ao",
+        "salario": 10000000,
+        "estado": "IC",
+        "empresa": "FLEVES",
+        "idade": 19,
+        "genero": "",
+        "cpf": "234.433.543-18"
+    },
+    {
+        "nome": "Debora",
+        "email": "debora@gmail.co.ao",
+        "salario": 60000000,
+        "estado": "IC",
+        "empresa": "FLEVES",
+        "idade": 19,
+        "genero": "F",
+        "cpf": "543.987.435-17"
+    },
+    {
+        "nome": "Miguel",
+        "email": "miguel@gmail.co.ao",
+        "salario": 50000000,
+        "estado": "IC",
+        "empresa": "FLEVES",
+        "idade": 18,
+        "genero": "",
+        "cpf": "235.544.543-81"
+    },
+    {
+        "nome": "Dom",
+        "email": "dom@gmail.co.ao",
+        "salario": 10000000,
+        "estado": "IC",
+        "empresa": "FLEVES",
+        "idade": 19,
+        "genero": "M",
+        "cpf": "124.544.768-71"
+    },
+    {
+        "nome": "Malu",
+        "email": "malu@gmail.co.ao",
+        "salario": 200000,
+        "estado": "IC",
+        "empresa": "FLEVES",
+        "idade": 20,
+        "genero": "F",
+        "cpf": "203.433.303-91"
+    },
+    {
+        "nome": "Mingas",
+        "email": "mingas@gmail.co.ao",
+        "salario": 100000,
+        "estado": "IC",
+        "empresa": "FLEVES",
+        "idade": 15,
+        "genero": "F",
+        "cpf": "321.456.789-81"
+    },
+    {
+        "nome": "Dedy",
+        "email": "deby@gmail.co.ao",
+        "salario": 10000000,
+        "estado": "IC",
+        "empresa": "FLEVES",
+        "idade": 20,
+        "genero": "M",
+        "cpf": "234.123.232-21"
+    }
+]

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classes</title>
+    <script src="aula86.js" defer></script>
+    <script src="aula87.js" defer></script>
+    <style>
+        body{
+            background-color: #12c59e;
+        }
+        form{
+            width: 200px;
+            margin: 80px auto;
+            border: 10px;
+            display: block;
+        }
+        .error-text{
+            font-size: 12px;
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <h1>Classes</h1> 
+    <form action="/" method="post" class="formulario">
+        <label for="">Nome</label>
+        <input type="text" class="nome validar">
+        <label for="">Sobrenome</label>
+        <input type="text" class="sobrenome validar">
+        <label for="">CPF</label>
+        <input type="number/text" class="cpf validar">
+        <label for="">Usuário</label>
+        <input type="text" class="usuario validar">
+        <label for="">Senha</label>
+        <input type="password" class="senha validar">
+        <label for="">Confirma senha</label>
+        <input type="password" class="confirma-senha validar">
+        <button type="submit">Enviar</button>
+    </form>
+</body>
+</html>

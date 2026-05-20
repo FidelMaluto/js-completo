@@ -1,0 +1,17 @@
+<%- include('includes/head'); %>
+
+<body>
+    <div>
+        <p>
+            <%= titulo %>
+        </p>
+        <form action="/" method="post">
+            <input type="hidden" name="_csrf" value="<%= csrfToken%>">
+            <label>Cliente</label>
+            <input type="text" name="cliente" id="cliente">
+            <button>Submit</button>
+        </form>
+    </div>
+</body>
+
+</html>
