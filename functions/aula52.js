@@ -2,7 +2,7 @@
 const nome = 'Luiz';
 
 function falaNome(){
-    console.log(nome)
+    console.log(nome);
 }
 
 // function usaFalaNome(){
@@ -14,4 +14,5 @@ function usaFalaNome(){
     const nome = 'Maluto';
     falaNome();
 }
-usaFalaNome()
+
+usaFalaNome();

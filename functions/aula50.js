@@ -21,19 +21,20 @@ function funcao([nome, sobrenome, idade]){
 
 funcao(['Lweji', 'Deby', 15]);
 
-// const conta = function(operador, acumulador, ...numeros){
-//     for(let numero of numeros){
-//         if(operador === '+') acumulador += numero;
-//         if(operador === '-') acumulador -= numero;
-//         if(operador === '*') acumulador *= numero;
-//         if(operador === '/') acumulador /= numero;
-//     }
+const conta = function(operador, acumulador, ...numeros){
+    for(let numero of numeros){
+        if(operador === '+') acumulador += numero;
+        if(operador === '-') acumulador -= numero;
+        if(operador === '*') acumulador *= numero;
+        if(operador === '/') acumulador /= numero;
+    }
 
-//     console.log(acumulador);
-// }
+    console.log(acumulador);
+}
 // conta('/', 1, 10, 10, 10, 10)
 
-const conta = (...args) =>{
-    console.log(args);
-};
-conta('+', 1, 2, 3, 4)
+// const conta = (...args) =>{
+//     console.log(args);
+// };
+
+conta('/', 1, 2, 3, 4)
